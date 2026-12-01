@@ -1,5 +1,7 @@
 # MitoConcord — Windows downloads
 
+**Version 0.14.1:** Consistent circular control-region ordering in detail tables, comparison exports and sequence views. Unlicensed demos start with sequence-string comparison and allow changes to their comparison settings. The historical rule is no longer selectable. Older projects using that rule open with a method explanation and preselected sequence-string comparison; reference confirmation is required before calculation. Original variants and scientific calculation rules are retained.
+
 **Version 0.14.0:** Adds reference-aware positional comparison (variant-v1): actual rCRS bases, consistent IUPAC/reference handling, equivalent deletion notation, explicit unknown positions and insertion absence. Existing projects retain their saved method; select **Variant-based (positional)** in Settings and confirm the reference assumption to use the corrected comparison. Newly saved positional projects use schema 3 and require version 0.14.0 or later. String comparison retains its distance/reconstruction rules, with stricter unsupported-waiver checks and corrected reference/method metadata. No extra information panels. Technical regression, browser and native Windows checks passed; independent forensic laboratory validation remains pending.
 
 **Version 0.13.3:** Definite effective conflicts from segments without open indel boundaries can establish incompatibility even when another segment has an unresolved boundary. The interface reports the guaranteed lower bound and marks unresolved indel alignments explicitly. Original variant notation remains accessible, and evaluable regions follow circular control-region order. CSV and Excel distinguish diagnostic totals from the guaranteed lower bound. Reconstruction and edit distance remain string-v1; the revised assessment rule is string-boundary-decision-v2. Confirmed string projects saved by this version require reader 0.13.3. Technical regression and native Windows checks passed; independent scientific validation remains pending.
@@ -10,9 +12,11 @@ Previously named **mtDNA Analyzer**.
 
 [Download MitoConcord for Windows](https://github.com/Ferdi1706/mtDNA-Analyzer-Downloads/releases/latest/download/MitoConcord.exe)
 
+German user handbook: [PDF](https://github.com/Ferdi1706/mtDNA-Analyzer-Downloads/releases/latest/download/MitoConcord_Handbuch_DE.pdf) · [editable Word file](https://github.com/Ferdi1706/mtDNA-Analyzer-Downloads/releases/latest/download/MitoConcord_Handbuch_DE.docx)
+
 MitoConcord provides local mtDNA profile comparison, compatibility networks, control-region views and qualitative mixture screening.
 
-All views remain visible without a license. Three bundled synthetic demo projects can be analysed to explore the application. You can also select your own Sequencher reports or GeneMarkerHTS result files and inspect recognition metadata: the original PDF, detected sample names, variant counts and coverage. Extracted variant lists, diagnostic call details and source-text access for your own reports require a license and are withheld by the API when unlicensed. Adding profiles to a project, analysing your own data, editing settings and exporting results require a valid device-bound license. Project and sequence data are processed locally.
+All views remain visible without a license. Three bundled synthetic demo projects can be analysed to explore the application. Demos start with sequence-string comparison, and their comparison settings can be changed without a license; reopening a demo restores its defaults. You can also select your own Sequencher reports or GeneMarkerHTS result files and inspect recognition metadata: the original PDF, detected sample names, variant counts and coverage. Extracted variant lists, diagnostic call details and source-text access for your own reports require a license and are withheld by the API when unlicensed. Adding profiles to a project, analysing your own data, editing your own project settings and exporting results require a valid device-bound license. Project and sequence data are processed locally.
 
 The application checks for new versions in the background at startup and on request in **License & updates**. Available updates include release notes loaded from the signed GitHub manifest. Installation requires confirmation. The previous EXE is retained for rollback; the application restarts automatically and confirms successful installation. Latest-version status is shown only after a verified release check.
 
@@ -20,7 +24,7 @@ Updating an existing installation changes the visible name and application icon 
 
 This repository distributes application binaries and signed update metadata. It contains no laboratory projects, genetic data, application source repository, license keys or private signing keys. GitHub's automatically generated source archives contain this download repository's documentation, not the application source.
 
-Release assets: `MitoConcord.exe`, the identical compatibility asset `mtDNA_Analyzer_Desktop.exe`, `update.json` and `update.json.sig`. The signed manifest continues to reference the compatibility asset so previous versions can update. The application verifies the Ed25519 signature and executable SHA-256 before installation. Save active work before updating.
+Release assets: `MitoConcord.exe`, the identical compatibility asset `mtDNA_Analyzer_Desktop.exe`, `update.json`, `update.json.sig` and the German handbook in PDF/DOCX format. The signed manifest continues to reference the compatibility asset so previous versions can update. The application verifies the Ed25519 signature and executable SHA-256 before installation. Save active work before updating.
 
 Licensing is handled separately through Keygen, including periodic checks and time-limited signed offline access. This update process does not create Keygen release objects.
 
