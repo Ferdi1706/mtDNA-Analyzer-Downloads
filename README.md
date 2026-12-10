@@ -1,5 +1,12 @@
 # MitoConcord — Windows downloads
 
+## Version 0.15.5
+
+Gemeinsamer Mischungsvergleich: eine Mischung und ein oder mehrere Einzelprofile auswählen; Ergebnis, Sequenzansicht, Einzelbewertungen und Exporte direkt unter dem Formular.
+
+[Download und Änderungen 0.15.5](https://github.com/Ferdi1706/mtDNA-Analyzer-Downloads/releases/tag/v0.15.5)
+
+
 ## Version 0.15.4
 
 Profile direkt in der Ansicht anordnen: verbesserte konzentrische Kreisvorschau ohne rechteckige Fokusumrandung. Die redundante Profilreihenfolge entfällt.
