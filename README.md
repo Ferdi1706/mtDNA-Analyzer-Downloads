@@ -1,5 +1,12 @@
 # MitoConcord — Windows downloads
 
+## Version 0.15.4
+
+Profile direkt in der Ansicht anordnen: verbesserte konzentrische Kreisvorschau ohne rechteckige Fokusumrandung. Die redundante Profilreihenfolge entfällt.
+
+[Download und Änderungen 0.15.4](https://github.com/Ferdi1706/mtDNA-Analyzer-Downloads/releases/tag/v0.15.4)
+
+
 **Version 0.15.3:** Drag complete sequence rows or circular profile arcs, including coverage and calls. A full preview follows the pointer, other profiles move aside, and distant insertions support automatic scrolling; profiles are moved rather than swapped. Calls and position labels are again directly aligned, without detached position marks or long diagonal leaders. The current regional circle angle is retained. Project data, comparison direction and analytical results remain unchanged. Includes an updated German handbook.
 
 **Version 0.15.2:** The circular sequence view shows only the chosen analysis region or view window, without the outer mitogenome scaffold. Drag profile names with a mouse or touch, or use Alt + arrow keys. Display order is shared across sequence, pair, alignment, reconstructed-sequence and mixture views; colours, pagination and SVG exports follow it. Project data, selection, comparison direction and analytical results remain unchanged. Includes an updated German handbook.
