@@ -1,5 +1,12 @@
 # MitoConcord — Windows downloads
 
+## Version 0.15.7
+
+Demoprojekt mit 500 synthetischen Einzelprofilen und bis zu 18 sichtbare Profile je Seite in der Sequenzansicht. Das Handbuch wurde aktualisiert.
+
+[Download und Änderungen 0.15.7](https://github.com/Ferdi1706/mtDNA-Analyzer-Downloads/releases/tag/v0.15.7)
+
+
 ## Version 0.15.6
 
 Vollständige Probenliste ohne Seitenaufteilung und Kreisprofile ohne rechteckigen Fokusrahmen beim Anklicken und Ziehen.
