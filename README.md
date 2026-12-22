@@ -1,5 +1,12 @@
 # MitoConcord — Windows downloads
 
+## Version 0.15.9
+
+Die Projektübersicht zeigt den tatsächlichen Dateinamen der geöffneten Projektdatei.
+
+[Download und Änderungen 0.15.9](https://github.com/Ferdi1706/mtDNA-Analyzer-Downloads/releases/tag/v0.15.9)
+
+
 ## Version 0.15.8
 
 Die große Demo enthält 100 synthetische Einzelprofile mit acht räumlich getrennten Teilnetzen und elf maximalen Cliquen.
